@@ -1,0 +1,12 @@
+[package]
+name = "prts-daemon"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "prtsd"
+path = "src/main.rs"
+
+# Background daemon: lifecycle, signal handling, plugin orchestration
+[dependencies]
+prts-core = { path = "../prts-core" }

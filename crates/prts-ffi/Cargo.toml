@@ -1,0 +1,9 @@
+[package]
+name = "prts-ffi"
+version.workspace = true
+edition.workspace = true
+
+# FFI bindings to C++ inference engine (ONNX Runtime)
+# Uses `ort` crate for ONNX, `cxx` for custom C++ bridge
+[dependencies]
+prts-core = { path = "../prts-core" }

@@ -1,0 +1,9 @@
+[package]
+name = "prts-server"
+version.workspace = true
+edition.workspace = true
+
+# HTTP + WebSocket API gateway (axum)
+# Serves: REST API, WS real-time events, Web Dashboard assets
+[dependencies]
+prts-core = { path = "../prts-core" }

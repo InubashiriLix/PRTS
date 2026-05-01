@@ -1,0 +1,8 @@
+[package]
+name = "prts-core"
+version.workspace = true
+edition.workspace = true
+
+# Core abstractions: EventBus, Plugin trait, Config, Storage, Types
+[dependencies]
+# TODO: add as implemented

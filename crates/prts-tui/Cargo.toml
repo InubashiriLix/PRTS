@@ -1,0 +1,13 @@
+[package]
+name = "prts-tui"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "prts"
+path = "src/main.rs"
+
+# Terminal UI (ratatui + crossterm)
+# Screens: Dashboard, Chat, Settings, Logs
+[dependencies]
+prts-core = { path = "../prts-core" }
